@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do Schedules</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="todo-container">
+    <h2>🌿 To-Do Schedules</h2>
+
+    <!-- Schedule Selector -->
+    <select id="schedule-select">
+      <option value="morning">Morning Schedule</option>
+      <option value="weekend">Weekend Schedule</option>
+    </select>
+
+    <!-- To-Do List -->
+    <ul id="todo-list"></ul>
+
+    <!-- Controls -->
+    <div class="controls">
+      <input type="text" id="new-task" placeholder="Add new task...">
+      <button id="add-task">Add</button>
+    </div>
+
+    <button id="reset">Reset Checklist</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
